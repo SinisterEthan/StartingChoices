@@ -167,4 +167,4 @@ Made by OblitusEs. The class gear is built from Valheim's own items, repainted a
 
 ## Feedback
 
-Bugs, ideas and questions: [OblitusEs mods Discord](https://discord.gg/YaQKEmCptD).
+Bugs, ideas and questions: [OblitusEs mods Discord](https://discord.gg/NYysUcywHZ).
