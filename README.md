@@ -59,7 +59,7 @@ Every player needs the mod: the Class Token and the class gear are new items.
 
 Restart the game after changing anything. Every file here is per player, on the client: on a server, give everyone the same files.
 
-### Mod config: `BepInEx/config/com.oblitus.startingchoices.cfg`
+### Mod config: `BepInEx/config/OblitusEs.StartingChoices.cfg`
 
 | Section | Setting | Default | What it does |
 |---|---|---|---|
@@ -159,7 +159,7 @@ Console commands (with devcommands): `sc_list`, `sc_pick <class>`, `sc_reset`, `
 
 ## Coming from Starterclass
 
-StartingChoices used to be called Starterclass. On the first start, your settings, your `classes.yml` and each character's chosen class carry over by themselves. The old files are left in place. Remove the old Starterclass dll if it is still installed: while both are there, StartingChoices stays off and says so in the log.
+StartingChoices used to be called Starterclass. On the first start, your settings, your `classes.yml` and each character's chosen class carry over by themselves. The old files are left in place. Settings from StartingChoices 0.1.0 (`com.oblitus.startingchoices.cfg`) carry over the same way into `OblitusEs.StartingChoices.cfg`. Remove an old Starterclass or StartingChoices dll if it is still installed: while both are there, StartingChoices stays off and says so in the log.
 
 ## Credits
 
